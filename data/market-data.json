@@ -1,29 +1,29 @@
 {
     "source":  "Bank of England, UK gilt zero coupon yield curves",
-    "asAt":  "2026-12-09",
-    "generatedAt":  "2026-12-12T00:42:30",
+    "asAt":  "2026-12-10",
+    "generatedAt":  "2026-12-15T03:56:46",
     "giltCurve":  [
                       {
                           "term":  5,
-                          "yield":  0.047876
+                          "yield":  0.047747
                       },
                       {
                           "term":  10,
-                          "yield":  0.051156
+                          "yield":  0.050941
                       },
                       {
                           "term":  20,
-                          "yield":  0.056104
+                          "yield":  0.055915
                       }
                   ],
     "volatility":  {
                        "method":  "Standard deviation of 12-month changes in month-end values",
                        "lookbackYears":  10,
-                       "from":  "2016-12-09",
+                       "from":  "2016-12-10",
                        "curve":  [
                                      {
                                          "term":  5,
-                                         "yieldVol":  0.00924,
+                                         "yieldVol":  0.00923,
                                          "inflationVol":  0.00566
                                      },
                                      {
