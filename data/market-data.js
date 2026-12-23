@@ -2,7 +2,7 @@
 window.HEADROOM_MARKET = {
     "source":  "Bank of England, UK gilt zero coupon yield curves",
     "asAt":  "2026-12-17",
-    "generatedAt":  "2026-12-22T15:12:26",
+    "generatedAt":  "2026-12-23T15:01:54",
     "giltCurve":  [
                       {
                           "term":  5,
