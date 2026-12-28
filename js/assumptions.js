@@ -1,5 +1,5 @@
 /*
- * Asset class assumption sets: the built-in placeholder set, CSV import/export,
+ * Headroom asset class assumption sets: the built-in placeholder set, CSV import/export,
  * and storage of uploaded sets in this browser.
  *
  * CSV layout (opens and saves cleanly in Excel):
@@ -21,7 +21,7 @@
     id: 'builtin-placeholder',
     name: 'Placeholder assumptions',
     asAt: '2026-09-28',
-    source: 'Illustrative round numbers chosen for the prototype. Not calibrated to any published assumptions.',
+    source: 'Illustrative round numbers chosen for the Headroom prototype. Not calibrated to any published assumptions.',
     builtIn: true,
     classes: [
       { name: 'Global equity', premium: 0.045, vol: 0.17 },

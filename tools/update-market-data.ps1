@@ -1,4 +1,4 @@
-# Downloads market and longevity data and writes data/market-data.js:
+# Headroom: downloads market and longevity data and writes data/market-data.js:
 #   - Bank of England: the latest nominal gilt zero coupon yields at 5, 10 and 20 years, and the
 #     historical volatility of nominal yields and market implied inflation at those terms
 #     (standard deviation of 12-month changes in month-end values over the lookback period)

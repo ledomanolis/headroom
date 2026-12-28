@@ -1,3 +1,4 @@
+// Headroom: inputs, charts, PDF and Excel downloads, and live market data.
 (function () {
   'use strict';
 
@@ -377,7 +378,7 @@
         kind: 'info',
         lines: [saved
           ? `Loaded "${set.name}". It's saved in this browser for next time.`
-          : `Loaded "${set.name}" for this visit only. This browser wouldn't let the app save it.`]
+          : `Loaded "${set.name}" for this visit only. This browser wouldn't let Headroom save it.`]
       };
       renderGrowth();
       update();
@@ -813,7 +814,7 @@
 
     document.getElementById('report').innerHTML = `
       <header class="r-head">
-        <div class="r-brand"><span class="logo">H</span><div><div class="r-title">Surplus options summary</div>
+        <div class="r-brand"><span class="logo">H</span><div><div class="r-title">Headroom: surplus options summary</div>
           <div class="r-meta">Headroom · ${new Date(lastRun.runAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}
           · Results for year ${viewYear} · Stresses: ${escapeHtml(stressText)}</div></div></div>
       </header>

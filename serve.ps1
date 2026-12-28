@@ -1,4 +1,4 @@
-# Serves this folder at http://localhost:8080 for local previewing. Stop with Ctrl+C.
+# Headroom: serves this folder at http://localhost:8080 for local previewing. Stop with Ctrl+C.
 # GET /api/market returns live market data: if the saved data is older than -RefreshMinutes,
 # it first runs tools/update-market-data.ps1 to fetch the latest from the Bank of England.
 param([int]$Port = 8080, [int]$RefreshMinutes = 60)
@@ -38,7 +38,7 @@ function Send-Market($ctx) {
 $listener = New-Object System.Net.HttpListener
 $listener.Prefixes.Add("http://localhost:$Port/")
 $listener.Start()
-Write-Host "Serving $root at http://localhost:$Port/"
+Write-Host "Headroom: serving $root at http://localhost:$Port/"
 
 while ($listener.IsListening) {
   $ctx = $listener.GetContext()

@@ -1,6 +1,6 @@
 Assumption set,Placeholder assumptions
 As at,2026-09-28
-Source,Illustrative round numbers chosen for the prototype. Not calibrated to any published assumptions.
+Source,Illustrative round numbers chosen for the Headroom prototype. Not calibrated to any published assumptions.
 
 Asset class,Return over gilts %,Volatility %,Global equity,Emerging market equity,Private equity,Multi-asset credit,Private credit,Diversified growth fund,Asset-backed securities,Capital call finance,Asset-backed finance,Infrastructure debt,Absolute return bonds,Private property,Distressed debt,Corporate bonds
 Global equity,4.5,17,1,0.8,0.7,0.6,0.5,0.8,0.3,0.2,0.3,0.3,0.3,0.5,0.6,0.4
