@@ -7,7 +7,7 @@
 # Run from anywhere:  powershell -ExecutionPolicy Bypass -File tools\update-market-data.ps1
 # Optional:           -LookbackYears 15 -LongevityLookbackYears 30 -OnsMaxAgeDays 0 (force ONS refresh)
 
-param([int]$LookbackYears = 10, [int]$LongevityLookbackYears = 20, [int]$OnsMaxAgeDays = 30)
+param([int]$LookbackYears = 10, [int]$LongevityLookbackYears = 20, [int]$OnsMaxAgeDays = 1)
 
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent

@@ -32,7 +32,7 @@ Illustrative only. The model is deliberately simple and needs review by a qualif
 The site is published with GitHub Pages by `.github/workflows/deploy.yml`:
 
 - every push to `main` deploys the site;
-- every weekday at 07:30 UTC (or on a manual run from the Actions tab) it refreshes the Bank of England and ONS data, commits it, and deploys.
+- twice a day, every day at 07:30 and 19:30 UTC (or on a manual run from the Actions tab) it refreshes the Bank of England and ONS data, commits it, and deploys.
 
 On the hosted site the page reads `data/market-data.json`; locally, `serve.ps1` refreshes it on demand instead.
 

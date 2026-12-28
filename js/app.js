@@ -1134,6 +1134,14 @@
     el.className = `market-status ${kind || ''}`;
   }
 
+  // The data is checked every day; the Bank of England doesn't publish on weekends or holidays,
+  // so say when it was last checked if that's later than the date of the latest published curve.
+  function checkedNote() {
+    if (!MARKET.generatedAt) return '';
+    const checked = MARKET.generatedAt.slice(0, 10);
+    return checked > MARKET.asAt ? ` (latest published; checked ${fmtDate(checked)})` : '';
+  }
+
   // Asks the local server for the latest market data (it fetches from the Bank of England if its
   // copy is over an hour old). Inputs still at the old market value move to the new one; inputs
   // the user has typed over are left alone.
@@ -1170,7 +1178,7 @@
       update();
       setMarketStatus(refreshFailed
         ? `Couldn't reach the Bank of England; using data as at ${fmtDate(MARKET.asAt)}`
-        : `Market data as at ${fmtDate(MARKET.asAt)}`, refreshFailed ? 'warn' : 'ok');
+        : `Market data as at ${fmtDate(MARKET.asAt)}${checkedNote()}`, refreshFailed ? 'warn' : 'ok');
     } catch (e) {
       setMarketStatus(`Using saved market data as at ${fmtDate(MARKET.asAt)}`, 'warn');
     }

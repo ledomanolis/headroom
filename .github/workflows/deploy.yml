@@ -1,4 +1,4 @@
-# Publishes the site to GitHub Pages, and refreshes the market data every weekday morning.
+# Publishes the site to GitHub Pages, and refreshes the market data twice every day.
 #   - push to main: deploy the site as it is
 #   - schedule / manual run: refresh Bank of England and ONS data, commit it, then deploy
 name: Refresh data and deploy
@@ -7,7 +7,8 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '30 7 * * 1-5'   # 07:30 UTC, Monday to Friday
+    - cron: '30 7 * * *'    # 07:30 UTC, every day
+    - cron: '30 19 * * *'   # 19:30 UTC, every day (backup if the morning run is late or fails)
   workflow_dispatch:
 
 permissions:
