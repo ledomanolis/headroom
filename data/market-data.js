@@ -2,7 +2,7 @@
 window.HEADROOM_MARKET = {
     "source":  "Bank of England, UK gilt zero coupon yield curves",
     "asAt":  "2026-12-17",
-    "generatedAt":  "2026-12-28T22:03:39",
+    "generatedAt":  "2026-12-29T15:54:03",
     "giltCurve":  [
                       {
                           "term":  5,
@@ -43,14 +43,10 @@ window.HEADROOM_MARKET = {
                       "source":  "ONS national life tables, UK",
                       "method":  "Standard deviation of year-to-year changes in life expectancy at 65 (average of men and women)",
                       "lookbackYears":  20,
-                      "fromPeriod":  "2002-2004",
-                      "toPeriod":  "2022-2024",
-                      "volYears":  0.1312,
+                      "fromPeriod":  "2003-2005",
+                      "toPeriod":  "2023-2025",
+                      "volYears":  0.13,
                       "lifeExpectancy65":  [
-                                               {
-                                                   "period":  "2002-2004",
-                                                   "years":  17.78
-                                               },
                                                {
                                                    "period":  "2003-2005",
                                                    "years":  18
@@ -125,11 +121,15 @@ window.HEADROOM_MARKET = {
                                                },
                                                {
                                                    "period":  "2021-2023",
-                                                   "years":  19.735
+                                                   "years":  19.745
                                                },
                                                {
                                                    "period":  "2022-2024",
-                                                   "years":  19.945
+                                                   "years":  19.95
+                                               },
+                                               {
+                                                   "period":  "2023-2025",
+                                                   "years":  20.13
                                                }
                                            ]
                   }
