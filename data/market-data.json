@@ -1,7 +1,7 @@
 {
     "source":  "Bank of England, UK gilt zero coupon yield curves",
     "asAt":  "2026-12-17",
-    "generatedAt":  "2026-12-31T15:34:36",
+    "generatedAt":  "2027-01-01T00:51:40",
     "giltCurve":  [
                       {
                           "term":  5,
